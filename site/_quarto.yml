@@ -1,8 +1,9 @@
 project:
   type: website
   output-dir: _site
-  # Only these files are rendered. The R and Python lessons elsewhere in the
-  # repo are left alone.
+  resources:
+    - desmos-embeds/
+  # Only these files are rendered...
   render:
     - index.qmd
     - probability-teacher-edition.qmd
